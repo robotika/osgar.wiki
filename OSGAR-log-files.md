@@ -1,0 +1,28 @@
+# osgar_170608_133319.zip
+230M  
+- preliminary test before the CZU Garden Celebration/Show/Party
+- the spacing of cones was set to 12m x 5m
+
+# osgar_170613_180934.zip
+30M  
+
+# osgar_170613_181135.zip
+52M
+
+# osgar_170620_174105.zip
+59M
+
+# osgar_170620_174401.zip
+22M
+
+# osgar_170620_174526.zip
+20M
+
+# osgar_170620_175018.zip
+23M
+
+# osgar_170620_175155.zip
+16M
+
+# osgar_170620_175322.zip
+65M
