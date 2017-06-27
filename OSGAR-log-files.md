@@ -26,3 +26,17 @@
 
 # osgar_170620_175322.zip
 65M
+
+----------------
+
+# osgar_170627_173554.zip
+39M
+- re-calibrated steering center
+- 18s gap in laser data
+- image processing of cones
+- B&W images for stereo
+
+# osgar_170627_173843.zip
+61M
+
+
