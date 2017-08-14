@@ -43,16 +43,16 @@
 
 # Log files containing "config.json"
 
-# [osgar_170808_161400.zip](http://osgar.robotika.cz/osgar_170808_161400.zip)
+## [osgar_170808_161400.zip](http://osgar.robotika.cz/osgar_170808_161400.zip)
 2.5M
 - short log for `helloworld.py` moving 1m forward
 
-# [osgar_170808_170333.zip](http://osgar.robotika.cz/osgar_170808_170333.zip)
+## [osgar_170808_170333.zip](http://osgar.robotika.cz/osgar_170808_170333.zip)
 31M
 - failing navigation in front of the CZU hall
 - left wheel with encoder not fully inflated
 
-# [osgar_170808_170638.zip](http://osgar.robotika.cz/osgar_170808_170638.zip)
+## [osgar_170808_170638.zip](http://osgar.robotika.cz/osgar_170808_170638.zip)
 28M
 - failure due to missing laser data
 
