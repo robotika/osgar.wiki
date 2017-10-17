@@ -56,3 +56,23 @@
 28M
 - failure due to missing laser data
 
+----------------
+
+# Mapping cones (ver0)
+
+## [osgar_171017_155343.zip](http://osgar.robotika.cz/osgar_171017_155343.zip)
+23.5M
+- first test outside the CZU hall
+- "moving cone" to direct John Deere from the street
+
+## [osgar_171017_160157.zip](http://osgar.robotika.cz/osgar_171017_160157.zip)
+11M
+- quick test on testing field
+- navigation towards wire instead of closer cone
+
+## [osgar_171017_160334.zip](http://osgar.robotika.cz/osgar_171017_160334.zip)
+71M
+- repeated triangle cone, person, tree
+- fails and navigates towards wire which is more straight
+- running person on last few laser scans
+
