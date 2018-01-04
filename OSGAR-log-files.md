@@ -1,3 +1,19 @@
+# Round hall parking lot testing
+
+# [osgar_170530_161122.zip](http://osgar.robotika.cz/osgar_170530_161122.zip)
+231M
+
+# [osgar_170530_162123.zip](http://osgar.robotika.cz/osgar_170530_162123.zip)
+166M
+
+# [osgar_170530_164316.zip](http://osgar.robotika.cz/osgar_170530_164316.zip)
+467M
+
+# [osgar_170530_170246.zip](http://osgar.robotika.cz/osgar_170530_170246.zip)
+23M
+
+----------------
+
 # osgar_170608_133319.zip
 230M  
 - preliminary test before the CZU Garden Celebration/Show/Party
